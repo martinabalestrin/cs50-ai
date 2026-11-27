@@ -1,0 +1,13 @@
+[project]
+name = "cs50-ai"
+version = "0.1.0"
+description = "Add your description here"
+requires-python = ">=3.12"
+dependencies = [
+    "pygame>=2.6.1",
+]
+
+[tool.uv.workspace]
+members = [
+    "week-0-search/tictactoe",
+]
